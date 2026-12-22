@@ -15,7 +15,7 @@
     <span class="tag">Linux kernel</span>
     <span class="tag">sunrpc / auth_gss</span>
     <span class="tag">race condition</span>
-    <span class="tag status">Submitted upstream, under review</span>
+    <span class="tag status">Accepted, queued in linux-next</span>
   </div>
   <h1>A NULL pointer in the SUNRPC cred shrinker</h1>
   <p class="lede">A one-line store without a lock, a memory shrinker running at the wrong moment, and a kernel oops in <code>kswapd</code> at address <code>0xc</code>.</p>
@@ -145,7 +145,7 @@ rpcauth_unhash_cred(struct rpc_cred *cred)
   </div>
 
   <div class="sources">
-    <p>Patch: <a href="https://lore.kernel.org/all/20261125180751.3804694-1-dan.aloni@vastdata.com/">[PATCH] sunrpc: don't dereference a destroyed credcache from the cred shrinker</a> (linux-nfs, 25 Nov 2026). Worked on with the VAST Data team, who submitted it upstream. Status: submitted, under review.</p>
+    <p>Patch: <a href="https://lore.kernel.org/all/20261125180751.3804694-1-dan.aloni@vastdata.com/">[PATCH] sunrpc: don't dereference a destroyed credcache from the cred shrinker</a> (linux-nfs, 25 Nov 2026). Worked on with the VAST Data team, who submitted it upstream. Status: accepted by the NFS client maintainer, <a href="https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/commit/?id=7c0f9783cafeec1b45a94d039c5ad080d63ff86f">queued in linux-next</a>.</p>
   </div>
 
   <footer>Built and hosted with GitHub Pages.</footer>
